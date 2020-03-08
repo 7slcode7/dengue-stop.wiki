@@ -27,3 +27,19 @@
 
       Ex : `sdk.dir=D:\\SDKs\\AndroidSDK`
 
+2. If you are getting error called **"unable to load scripts from assets** follow these steps."
+
+   * Got to the android directory of the project & execute below command.
+     `gradlew.bat clean`
+   * You will get **index.android.js** and **index.ios.js** files.
+   * Go to the root directory and execute below command.
+     `react-native bundle --platform android --dev false --entry-file index.android.js --bundle-output 
+     android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res`
+   * You will able to execute/load the application now.
+
+
+
+
+
+
+
